@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Didi 🎂</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #fff1b8, #ffc3d8, #c7d2fe);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+      text-align: center;
+    }
+
+    .box {
+      background: rgba(255, 255, 255, 0.86);
+      backdrop-filter: blur(10px);
+      padding: 28px;
+      border-radius: 25px;
+      width: 90%;
+      max-width: 520px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+      z-index: 2;
+    }
+
+    .name {
+      font-size: 26px;
+      color: #f97316;
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+
+    h1 {
+      color: #db2777;
+      margin-bottom: 18px;
+    }
+
+    p {
+      color: #7c2d12;
+      font-size: 17px;
+      line-height: 1.5;
+    }
+
+    button {
+      padding: 13px 22px;
+      margin: 10px;
+      border: none;
+      border-radius: 25px;
+      background: #f97316;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    button:hover {
+      transform: scale(1.08);
+      background: #db2777;
+    }
+
+    .calendar-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: #db2777;
+      font-weight: bold;
+      font-size: 20px;
+      margin-bottom: 15px;
+    }
+
+    .calendar-header button {
+      padding: 8px 14px;
+      margin: 0;
+    }
+
+    .weekdays,
+    .calendar-grid {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 8px;
+    }
+
+    .weekdays div {
+      color: #db2777;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    .day {
+      padding: 12px 0;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.45);
+      color: #db2777;
+      cursor: pointer;
+      transition: 0.2s;
+      border: 1px solid rgba(249, 115, 22, 0.45);
+    }
+
+    .day:hover {
+      background: #f97316;
+      color: white;
+      transform: scale(1.08);
+    }
+
+    .empty {
+      background: transparent;
+      border: none;
+      cursor: default;
+    }
+
+    .disabled {
+      opacity: 0.35;
+      cursor: not-allowed;
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    .disabled:hover {
+      background: rgba(255, 255, 255, 0.2);
+      color: #db2777;
+      transform: none;
+    }
+
+    .selected {
+      background: #f97316;
+      color: white;
+      font-weight: bold;
+    }
+
+    .option {
+      display: block;
+      width: 85%;
+      margin: 10px auto;
+      background: #fff7ed;
+      color: #db2777;
+      border: 2px solid #fdba74;
+    }
+
+    .option:hover {
+      background: #f97316;
+      color: white;
+    }
+
+    .page {
+      display: none;
+    }
+
+    #questionPage {
+      display: block;
+    }
+
+    .floating-emoji {
+      position: fixed;
+      bottom: -20px;
+      font-size: 24px;
+      animation: floatUp 6s linear infinite;
+      opacity: 0.85;
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    @keyframes floatUp {
+      0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+      }
+
+      100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+      }
+    }
+
+    .confetti {
+      position: fixed;
+      font-size: 26px;
+      z-index: 5;
+      animation: burst 1.5s ease-out forwards;
+      pointer-events: none;
+    }
+
+    @keyframes burst {
+      0% {
+        transform: translate(0, 0) scale(0.5) rotate(0deg);
+        opacity: 1;
+      }
+
+      100% {
+        transform: translate(var(--x), var(--y)) scale(1.4) rotate(720deg);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="box page" id="questionPage">
+    <div class="name">Happy Birthday Didi 🎂</div>
+    <h1>Would you like to go on a family dinner with us (Lamba Family)? 🥳</h1>
+    <p>We want to celebrate your special day together with lots of smiles, food, and fun. 🎈</p>
+    <button onclick="openCalendar()">Yes, let's go 🎉</button>
+    <button onclick="alert('Please say yes, Didi! 🥺🎂')">Maybe later</button>
+  </div>
+
+  <div class="box page" id="datePage">
+    <div class="name">Happy Birthday Didi 🎂</div>
+    <h1>Choose our dinner date 📅</h1>
+
+    <div class="calendar-header">
+      <button onclick="changeMonth(-1)">‹</button>
+      <div id="monthYear"></div>
+      <button onclick="changeMonth(1)">›</button>
+    </div>
+
+    <div class="weekdays">
+      <div>Sun</div>
+      <div>Mon</div>
+      <div>Tue</div>
+      <div>Wed</div>
+      <div>Thu</div>
+      <div>Fri</div>
+      <div>Sat</div>
+    </div>
+
+    <br>
+
+    <div class="calendar-grid" id="calendar"></div>
+
+    <br>
+    <button onclick="goToTime()">Next</button>
+  </div>
+
+  <div class="box page" id="timePage">
+    <div class="name">Happy Birthday Didi 🎂</div>
+    <h1>What time works best? ⏰</h1>
+    <button class="option" onclick="selectTime('Morning')">Morning 🌅</button>
+    <button class="option" onclick="selectTime('Evening')">Evening 🌆</button>
+    <button class="option" onclick="selectTime('Night')">Night 🌙</button>
+  </div>
+
+  <div class="box page" id="foodPage">
+    <div class="name">Happy Birthday Didi 🎂</div>
+    <h1>What are we feeling like eating? 🍽️</h1>
+
+    <button class="option" onclick="selectFood('Dessert')">Dessert 🍰</button>
+    <button class="option" onclick="selectFood('Biryani')">Biryani 🍛</button>
+    <button class="option" onclick="selectFood('Continental')">Continental 🍝</button>
+    <button class="option" onclick="selectFood('Desi Dhaba Style')">Desi Dhaba Style 🛻</button>
+    <button class="option" onclick="selectFood('Pizza')">Pizza 🍕</button>
+    <button class="option" onclick="selectFood('Chinese')">Chinese 🥡</button>
+    <button class="option" onclick="selectFood('Street Food')">Street Food 🌮</button>
+    <button class="option" onclick="selectFood('Cafe and Coffee')">Cafe and Coffee ☕</button>
+    <button class="option" onclick="selectFood('Ice Cream')">Ice Cream 🍦</button>
+    <button class="option" onclick="selectFood('Sushi')">Sushi 🍣</button>
+    <button class="option" onclick="selectFood('Burger')">Burger 🍔</button>
+    <button class="option" onclick="selectFood('North Indian')">North Indian 🫓</button>
+    <button class="option" onclick="selectFood('South Indian')">South Indian 🥞</button>
+    <button class="option" onclick="selectFood('You Choose')">You Choose 😌</button>
+  </div>
+
+  <div class="box page" id="finalPage">
+    <div class="name">Happy Birthday Didi 🎂</div>
+    <h1>Yayyy! Family dinner is planned 🎉</h1>
+    <p id="summary"></p>
+    <button onclick="sendWhatsApp()">Send it on WhatsApp 🎁</button>
+  </div>
+
+  <script>
+    let selectedDate = "";
+    let selectedTime = "";
+    let selectedFood = "";
+
+    let currentDate = new Date();
+    const today = new Date();
+    today.setHours(0, 0, 0, 0);
+
+    function showPage(pageId) {
+      document.querySelectorAll(".page").forEach(page => {
+        page.style.display = "none";
+      });
+
+      document.getElementById(pageId).style.display = "block";
+    }
+
+    function openCalendar() {
+      showPage("datePage");
+      renderCalendar();
+    }
+
+    function renderCalendar() {
+      const calendar = document.getElementById("calendar");
+      const monthYear = document.getElementById("monthYear");
+
+      calendar.innerHTML = "";
+
+      const year = currentDate.getFullYear();
+      const month = currentDate.getMonth();
+
+      const firstDay = new Date(year, month, 1).getDay();
+      const lastDate = new Date(year, month + 1, 0).getDate();
+
+      monthYear.innerText = currentDate.toLocaleString("default", {
+        month: "long",
+        year: "numeric"
+      });
+
+      for (let i = 0; i < firstDay; i++) {
+        const empty = document.createElement("div");
+        empty.className = "day empty";
+        calendar.appendChild(empty);
+      }
+
+      for (let day = 1; day <= lastDate; day++) {
+        const date = new Date(year, month, day);
+        date.setHours(0, 0, 0, 0);
+
+        const dayElement = document.createElement("div");
+        dayElement.className = "day";
+        dayElement.innerText = day;
+
+        if (date < today) {
+          dayElement.classList.add("disabled");
+        } else {
+          dayElement.onclick = function () {
+            document.querySelectorAll(".day").forEach(d => d.classList.remove("selected"));
+            dayElement.classList.add("selected");
+
+            selectedDate = date.toLocaleDateString("en-IN", {
+              day: "numeric",
+              month: "long",
+              year: "numeric"
+            });
+          };
+        }
+
+        calendar.appendChild(dayElement);
+      }
+    }
+
+    function changeMonth(direction) {
+      currentDate.setMonth(currentDate.getMonth() + direction);
+      renderCalendar();
+    }
+
+    function goToTime() {
+      if (!selectedDate) {
+        alert("Please choose a date first 🎂");
+        return;
+      }
+
+      showPage("timePage");
+    }
+
+    function selectTime(time) {
+      selectedTime = time;
+      showPage("foodPage");
+    }
+
+    function selectFood(food) {
+      selectedFood = food;
+
+      document.getElementById("summary").innerHTML = `
+        Date: <b>${selectedDate}</b><br>
+        Time: <b>${selectedTime}</b><br>
+        Food mood: <b>${selectedFood}</b>
+      `;
+
+      showPage("finalPage");
+      startConfetti();
+    }
+
+    function sendWhatsApp() {
+      const phoneNumber = "YOUR_PHONE_NUMBER_HERE";
+
+      const message = encodeURIComponent(
+        `Didi said YES to the family dinner! 🎂\n` +
+        `Date: ${selectedDate}\n` +
+        `Time: ${selectedTime}\n` +
+        `Food mood: ${selectedFood}\n` +
+        `From: Lamba Family 🥳`
+      );
+
+      window.location.href = `https://wa.me/${phoneNumber}?text=${message}`;
+    }
+
+    function createFloatingEmoji() {
+      const emojis = ["🎂", "🎈", "🥳", "🧸", "🌸", "🍰", "✨", "🎁"];
+      const emoji = document.createElement("div");
+      emoji.className = "floating-emoji";
+      emoji.innerHTML = emojis[Math.floor(Math.random() * emojis.length)];
+      emoji.style.left = Math.random() * 100 + "vw";
+      emoji.style.animationDuration = Math.random() * 3 + 4 + "s";
+      document.body.appendChild(emoji);
+
+      setTimeout(() => {
+        emoji.remove();
+      }, 7000);
+    }
+
+    setInterval(createFloatingEmoji, 400);
+
+    function startConfetti() {
+      const emojis = ["🎉", "🎊", "🎂", "✨", "🥳", "🍕", "🎈", "🎁"];
+
+      for (let i = 0; i < 120; i++) {
+        setTimeout(() => {
+          const confetti = document.createElement("div");
+          confetti.className = "confetti";
+          confetti.innerHTML = emojis[Math.floor(Math.random() * emojis.length)];
+
+          confetti.style.left = "50vw";
+          confetti.style.top = "50vh";
+
+          const x = (Math.random() - 0.5) * 600;
+          const y = (Math.random() - 0.5) * 600;
+
+          confetti.style.setProperty("--x", x + "px");
+          confetti.style.setProperty("--y", y + "px");
+          confetti.style.animationDuration = "1.5s";
+
+          document.body.appendChild(confetti);
+
+          setTimeout(() => {
+            confetti.remove();
+          }, 1800);
+        }, i * 8);
+      }
+    }
+  </script>
+
+</body>
+</html>
