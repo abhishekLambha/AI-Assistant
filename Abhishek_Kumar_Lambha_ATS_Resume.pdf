@@ -1,0 +1,500 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R 7 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 100 0 R /F2 101 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 5059 >>
+stream
+BT
+/F2 15 Tf
+1 0 0 1 232 738 Tm
+(ABHISHEK KUMAR LAMBHA) Tj
+/F1 9 Tf
+1 0 0 1 54 715 Tm
+(India | +91-9310430487 | abhishek.lambha@gmail.com | LinkedIn:) Tj
+/F1 9 Tf
+1 0 0 1 54 704 Tm
+(https://www.linkedin.com/in/abhishek-lambha-1aaa8192/) Tj
+/F2 11 Tf
+1 0 0 1 54 680 Tm
+(PROFESSIONAL SUMMARY) Tj
+/F1 9 Tf
+1 0 0 1 54 660 Tm
+(Software Developer with 5 years of professional experience in backend and full-stack) Tj
+/F1 9 Tf
+1 0 0 1 54 649 Tm
+(application development using Java, Spring Boot, Microservices, Node.js, Angular, REST APIs,) Tj
+/F1 9 Tf
+1 0 0 1 54 638 Tm
+(and SQL databases. Experienced in building secure enterprise applications, designing APIs,) Tj
+/F1 9 Tf
+1 0 0 1 54 627 Tm
+(integrating third-party services, managing database schemas, and supporting cloud-based) Tj
+/F1 9 Tf
+1 0 0 1 54 616 Tm
+(deployments on AWS. Strong background in requirement analysis, technical documentation, system) Tj
+/F1 9 Tf
+1 0 0 1 54 605 Tm
+(integration, reporting, production issue resolution, and cross-functional collaboration.) Tj
+/F2 11 Tf
+1 0 0 1 54 581 Tm
+(TECHNICAL SKILLS) Tj
+/F1 9 Tf
+1 0 0 1 66 561 Tm
+(- Programming Languages: Java, JavaScript, TypeScript, SQL) Tj
+/F1 9 Tf
+1 0 0 1 66 550 Tm
+(- Backend Technologies: Spring Boot, Spring Framework, Spring Data JPA, Microservices,) Tj
+/F1 9 Tf
+1 0 0 1 66 539 Tm
+(  Node.js, NestJS, REST API Development, MVC Architecture) Tj
+/F1 9 Tf
+1 0 0 1 66 528 Tm
+(- Frontend Technologies: Angular, HTML, CSS) Tj
+/F1 9 Tf
+1 0 0 1 66 517 Tm
+(- Databases: MySQL, PostgreSQL, MongoDB) Tj
+/F1 9 Tf
+1 0 0 1 66 506 Tm
+(- Cloud and DevOps: AWS, Amazon S3 Bucket, AWS API Gateway, Docker, Nginx, Eureka Service) Tj
+/F1 9 Tf
+1 0 0 1 66 495 Tm
+(  Discovery) Tj
+/F1 9 Tf
+1 0 0 1 66 484 Tm
+(- Messaging and Integration: RabbitMQ, REST APIs, Third-Party API Integration, Cashfree API) Tj
+/F1 9 Tf
+1 0 0 1 66 473 Tm
+(- Reporting and Monitoring: JasperReports, Jasper Tool, Datadog) Tj
+/F1 9 Tf
+1 0 0 1 66 462 Tm
+(- Database and Migration Tools: Flyway, Schema Migration, Database Design) Tj
+/F1 9 Tf
+1 0 0 1 66 451 Tm
+(- Core Competencies: Backend Development, Microservices Architecture, System Integration,) Tj
+/F1 9 Tf
+1 0 0 1 66 440 Tm
+(  Requirement Analysis, Low-Level Design, Technical Documentation, Project Coordination, Team) Tj
+/F1 9 Tf
+1 0 0 1 66 429 Tm
+(  Collaboration) Tj
+/F2 11 Tf
+1 0 0 1 54 405 Tm
+(PROFESSIONAL EXPERIENCE) Tj
+/F2 10 Tf
+1 0 0 1 54 381 Tm
+(Software Developer) Tj
+/F1 9 Tf
+1 0 0 1 54 363 Tm
+(Programming.com | Sep 2025 - Present) Tj
+/F1 9 Tf
+1 0 0 1 54 352 Tm
+(Client: Civix | Project: US Government Elections Platform) Tj
+/F1 9 Tf
+1 0 0 1 66 336 Tm
+(- Develop and maintain backend microservices for a US government elections platform using) Tj
+/F1 9 Tf
+1 0 0 1 66 325 Tm
+(  Java, Spring Boot, Microservices, PostgreSQL, Flyway, Angular, REST APIs, and AWS.) Tj
+/F1 9 Tf
+1 0 0 1 66 314 Tm
+(- Design and implement secure, high-availability REST APIs for election workflows, voter) Tj
+/F1 9 Tf
+1 0 0 1 66 303 Tm
+(  registration, ballot management, district management, precinct assignment, and election data) Tj
+/F1 9 Tf
+1 0 0 1 66 292 Tm
+(  processing.) Tj
+/F1 9 Tf
+1 0 0 1 66 281 Tm
+(- Work with PostgreSQL for data persistence and manage versioned database schema migrations) Tj
+/F1 9 Tf
+1 0 0 1 66 270 Tm
+(  using Flyway.) Tj
+/F1 9 Tf
+1 0 0 1 66 259 Tm
+(- Collaborate with frontend teams using Angular to deliver integrated, user-facing election) Tj
+/F1 9 Tf
+1 0 0 1 66 248 Tm
+(  management workflows.) Tj
+/F1 9 Tf
+1 0 0 1 66 237 Tm
+(- Support cloud-based deployment and application operations using AWS services, including API) Tj
+/F1 9 Tf
+1 0 0 1 66 226 Tm
+(  Gateway and Amazon S3 for application data and file handling.) Tj
+/F1 9 Tf
+1 0 0 1 66 215 Tm
+(- Build reporting and download features for election reports, vote counts, participation) Tj
+/F1 9 Tf
+1 0 0 1 66 204 Tm
+(  metrics, and operational reporting using JasperReports and backend reporting services.) Tj
+/F1 9 Tf
+1 0 0 1 66 193 Tm
+(- Monitor application behavior, investigate production issues, and support observability) Tj
+/F1 9 Tf
+1 0 0 1 66 182 Tm
+(  practices using tools such as Datadog.) Tj
+/F2 10 Tf
+1 0 0 1 54 162 Tm
+(Software Developer) Tj
+/F1 9 Tf
+1 0 0 1 54 144 Tm
+(Microtek International Pvt. Ltd. | Feb 2023 - Sep 2025) Tj
+/F1 9 Tf
+1 0 0 1 66 128 Tm
+(- Led end-to-end backend development activities, including requirement gathering, system) Tj
+/F1 9 Tf
+1 0 0 1 66 117 Tm
+(  design, API development, database design, testing support, and client coordination.) Tj
+/F1 9 Tf
+1 0 0 1 66 106 Tm
+(- Developed and maintained internal enterprise applications using Java, Spring Boot, Node.js,) Tj
+/F1 9 Tf
+1 0 0 1 66 95 Tm
+(  MySQL, REST APIs, and Microservices-based design patterns.) Tj
+/F1 9 Tf
+1 0 0 1 66 84 Tm
+(- Built scalable backend services for payment processing, distributor workflows, internal job) Tj
+/F1 9 Tf
+1 0 0 1 66 73 Tm
+(  posting, approval systems, and enterprise reporting.) Tj
+/F1 9 Tf
+1 0 0 1 66 62 Tm
+(- Integrated third-party APIs, including Cashfree API, for bank verification, KYC, transaction) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 100 0 R /F2 101 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 4517 >>
+stream
+BT
+/F1 9 Tf
+1 0 0 1 66 738 Tm
+(  processing, and secure financial workflows.) Tj
+/F1 9 Tf
+1 0 0 1 66 727 Tm
+(- Diagnosed and resolved backend defects, performance issues, and application stability) Tj
+/F1 9 Tf
+1 0 0 1 66 716 Tm
+(  problems across enterprise systems.) Tj
+/F1 9 Tf
+1 0 0 1 66 705 Tm
+(- Prepared low-level design documents, API documentation, technical specifications, and) Tj
+/F1 9 Tf
+1 0 0 1 66 694 Tm
+(  implementation notes for internal and client-facing applications.) Tj
+/F1 9 Tf
+1 0 0 1 66 683 Tm
+(- Collaborated with business users, frontend developers, QA teams, and stakeholders to deliver) Tj
+/F1 9 Tf
+1 0 0 1 66 672 Tm
+(  production-ready applications.) Tj
+/F2 10 Tf
+1 0 0 1 54 652 Tm
+(Process Associate) Tj
+/F1 9 Tf
+1 0 0 1 54 634 Tm
+(Genpact India Pvt. Ltd. | Oct 2016 - Jul 2017) Tj
+/F1 9 Tf
+1 0 0 1 66 618 Tm
+(- Supported API-driven product listing systems, issue resolution, documentation, and seller) Tj
+/F1 9 Tf
+1 0 0 1 66 607 Tm
+(  onboarding processes.) Tj
+/F1 9 Tf
+1 0 0 1 66 596 Tm
+(- Assisted with process improvement activities and operational support for technical product) Tj
+/F1 9 Tf
+1 0 0 1 66 585 Tm
+(  workflows.) Tj
+/F2 10 Tf
+1 0 0 1 54 565 Tm
+(Practitioner) Tj
+/F1 9 Tf
+1 0 0 1 54 547 Tm
+(Concentrix | Oct 2015 - Sep 2016) Tj
+/F1 9 Tf
+1 0 0 1 66 531 Tm
+(- Assisted with API integrations, technical documentation, operational process support, and) Tj
+/F1 9 Tf
+1 0 0 1 66 520 Tm
+(  workflow optimization.) Tj
+/F1 9 Tf
+1 0 0 1 66 509 Tm
+(- Coordinated with internal teams to resolve process issues and improve operational) Tj
+/F1 9 Tf
+1 0 0 1 66 498 Tm
+(  efficiency.) Tj
+/F2 11 Tf
+1 0 0 1 54 474 Tm
+(PROJECTS) Tj
+/F2 10 Tf
+1 0 0 1 54 450 Tm
+(Election Management System - US Government Elections Platform) Tj
+/F1 9 Tf
+1 0 0 1 54 432 Tm
+(Technologies: Java, Spring Boot, Microservices, PostgreSQL, Flyway, Angular, AWS, Amazon S3,) Tj
+/F1 9 Tf
+1 0 0 1 54 421 Tm
+(REST APIs, JasperReports, Datadog) Tj
+/F1 9 Tf
+1 0 0 1 66 405 Tm
+(- Developed backend microservices for election management workflows including voter) Tj
+/F1 9 Tf
+1 0 0 1 66 394 Tm
+(  registration, ballot management, district assignment, precinct assignment, and election data) Tj
+/F1 9 Tf
+1 0 0 1 66 383 Tm
+(  processing.) Tj
+/F1 9 Tf
+1 0 0 1 66 372 Tm
+(- Designed secure REST APIs to support data validation, workflow processing, reporting, and) Tj
+/F1 9 Tf
+1 0 0 1 66 361 Tm
+(  integration with frontend modules.) Tj
+/F1 9 Tf
+1 0 0 1 66 350 Tm
+(- Implemented PostgreSQL schemas and managed versioned database migrations using Flyway.) Tj
+/F1 9 Tf
+1 0 0 1 66 339 Tm
+(- Built reporting features for election reports, vote counts, participation metrics, and) Tj
+/F1 9 Tf
+1 0 0 1 66 328 Tm
+(  downloadable reports using JasperReports.) Tj
+/F1 9 Tf
+1 0 0 1 66 317 Tm
+(- Supported AWS-based deployment workflows and application integration with cloud services) Tj
+/F1 9 Tf
+1 0 0 1 66 306 Tm
+(  such as Amazon S3 and API Gateway.) Tj
+/F2 10 Tf
+1 0 0 1 54 286 Tm
+(Distributor Payment System) Tj
+/F1 9 Tf
+1 0 0 1 54 268 Tm
+(Technologies: Java, Spring Boot, Spring Data JPA, MySQL, REST APIs, Cashfree API) Tj
+/F1 9 Tf
+1 0 0 1 66 252 Tm
+(- Developed backend services for distributor payment processing, bank verification, KYC) Tj
+/F1 9 Tf
+1 0 0 1 66 241 Tm
+(  validation, transaction workflows, and retailer payment operations.) Tj
+/F1 9 Tf
+1 0 0 1 66 230 Tm
+(- Integrated Cashfree API to support secure payment and verification processes.) Tj
+/F1 9 Tf
+1 0 0 1 66 219 Tm
+(- Implemented transaction persistence, validation logic, and financial workflow tracking using) Tj
+/F1 9 Tf
+1 0 0 1 66 208 Tm
+(  MySQL and Spring Data JPA.) Tj
+/F1 9 Tf
+1 0 0 1 66 197 Tm
+(- Delivered REST APIs for secure distributor and retailer payment operations.) Tj
+/F2 10 Tf
+1 0 0 1 54 177 Tm
+(IJP - Internal Job Posting System) Tj
+/F1 9 Tf
+1 0 0 1 54 159 Tm
+(Technologies: Java, Spring Boot, MySQL, REST APIs) Tj
+/F1 9 Tf
+1 0 0 1 66 143 Tm
+(- Built backend APIs for internal job posting, candidate application workflows, CV upload, CV) Tj
+/F1 9 Tf
+1 0 0 1 66 132 Tm
+(  download, and job status management.) Tj
+/F1 9 Tf
+1 0 0 1 66 121 Tm
+(- Implemented job lifecycle features, including automatic job unlisting after application) Tj
+/F1 9 Tf
+1 0 0 1 66 110 Tm
+(  submission.) Tj
+/F1 9 Tf
+1 0 0 1 66 99 Tm
+(- Designed database structures and API workflows to support internal HR processes.) Tj
+/F2 10 Tf
+1 0 0 1 54 79 Tm
+(CAPEX Approval System) Tj
+/F1 9 Tf
+1 0 0 1 54 61 Tm
+(Technologies: Java, Spring Boot, MySQL, REST APIs, Reporting) Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 100 0 R /F2 101 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 1104 >>
+stream
+BT
+/F1 9 Tf
+1 0 0 1 66 738 Tm
+(- Developed backend workflows for capital expenditure approval based on hierarchical) Tj
+/F1 9 Tf
+1 0 0 1 66 727 Tm
+(  authorization matrices.) Tj
+/F1 9 Tf
+1 0 0 1 66 716 Tm
+(- Implemented role-based approval processes, request tracking, audit-ready reporting, and) Tj
+/F1 9 Tf
+1 0 0 1 66 705 Tm
+(  status management.) Tj
+/F1 9 Tf
+1 0 0 1 66 694 Tm
+(- Built REST APIs for approval routing, business validation, and reporting workflows.) Tj
+/F2 11 Tf
+1 0 0 1 54 670 Tm
+(EDUCATION) Tj
+/F1 9 Tf
+1 0 0 1 54 650 Tm
+(B.Tech in Electronics and Communication Engineering) Tj
+/F2 11 Tf
+1 0 0 1 54 626 Tm
+(CERTIFICATIONS) Tj
+/F1 9 Tf
+1 0 0 1 66 606 Tm
+(- Certified Full Stack Software Engineer) Tj
+/F1 9 Tf
+1 0 0 1 66 595 Tm
+(- O-Level Certificate) Tj
+/F2 11 Tf
+1 0 0 1 54 571 Tm
+(ADDITIONAL INFORMATION) Tj
+/F1 9 Tf
+1 0 0 1 66 551 Tm
+(- Languages: English, Hindi, Punjabi) Tj
+/F1 9 Tf
+1 0 0 1 66 540 Tm
+(- Preferred Roles: Java Developer, Backend Developer, Spring Boot Developer, Full Stack) Tj
+/F1 9 Tf
+1 0 0 1 66 529 Tm
+(  Developer, Microservices Developer, AWS Developer) Tj
+ET
+endstream
+endobj
+100 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+101 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 102
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000127 00000 n 
+0000000267 00000 n 
+0000005378 00000 n 
+0000005518 00000 n 
+0000010087 00000 n 
+0000010227 00000 n 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000000000 65535 f 
+0000011383 00000 n 
+0000011455 00000 n 
+trailer
+<< /Size 102 /Root 1 0 R >>
+startxref
+11532
+%%EOF
